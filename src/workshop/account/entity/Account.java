@@ -1,0 +1,19 @@
+package workshop.account.entity;
+public class Account {
+	//고객번호
+	private String custId;
+	//계좌번호 
+	private String acctId;
+	//잔액
+	private int balance;
+	
+	//getter, setter method 선언
+	public String getCustId() {
+		return custId;
+	}
+	
+	public void setCustId(String custId) {
+		this.custId = custId;
+	}
+	
+}
